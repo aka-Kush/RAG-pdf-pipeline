@@ -1,0 +1,9 @@
+numpy
+langchain-community
+langchain-core
+pathlib
+pypdf
+sentence-transformers
+chromadb
+langchain-groq
+python-dotenv
